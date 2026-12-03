@@ -3,6 +3,7 @@ import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 
 from flask import Flask, flash, redirect, render_template, request, url_for
 
@@ -76,8 +77,16 @@ def contact():
             (name, phone, email, service, message, datetime.now(timezone.utc).isoformat()),
         )
 
-    flash("Thank you! Your enquiry has been received. The Shravani Construction team will contact you.", "success")
-    return redirect(url_for("home") + "#contact")
+    whatsapp_message = (
+        "New STHAVORA website enquiry\n"
+        f"Name: {name}\n"
+        f"Phone: {phone}\n"
+        f"Email: {email or 'Not provided'}\n"
+        f"Service: {service or 'Not selected'}\n"
+        f"Project details: {message}"
+    )
+    whatsapp_url = "https://wa.me/919146585218?text=" + quote(whatsapp_message, safe="")
+    return redirect(whatsapp_url)
 
 
 @app.errorhandler(413)
