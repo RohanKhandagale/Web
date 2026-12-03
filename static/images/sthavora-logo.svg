@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
-<title id="title">STHAVORA logo</title><desc id="desc">Original architectural monogram and STHAVORA wordmark.</desc>
-<g fill="none" stroke="#142b45" stroke-width="12" stroke-linejoin="round">
-<path d="M185 120V48l72-38 72 38v72M218 120V67l39-21 39 21v53M329 120V35l54-25 54 25v85M360 120V55l23-11 23 11v65"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 180" role="img" aria-labelledby="title desc">
+<title id="title">STHAVORA logo</title>
+<desc id="desc">Geometric architectural monogram beside the STHAVORA wordmark and the tagline Building a better tomorrow.</desc>
+<g fill="none" stroke="#18342c" stroke-width="5" stroke-linecap="square" stroke-linejoin="round">
+<path d="M22 91 91 20l69 71v57H22Z"/><path d="M48 91V70l43-43 43 43v78"/><path d="M68 148V94l23-23 23 23v54"/><path d="M22 91h138"/>
 </g>
-<path d="M105 142L360 20l255 122M105 142h510" fill="none" stroke="#c79b4d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="360" y="220" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" letter-spacing="5" fill="#142b45">STHAVORA</text>
-<path d="M120 252h110M490 252h110" stroke="#c79b4d" stroke-width="3"/>
-<text x="360" y="260" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="5" fill="#142b45">BUILDING A BETTER TOMORROW</text>
+<path d="M22 91 91 20l69 71" fill="none" stroke="#c6a46a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 42h1v96" stroke="#c6a46a" stroke-width="2"/>
+<text x="218" y="91" fill="#18342c" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="700" letter-spacing="4.2">STHAVORA</text>
+<path d="M220 112h55M515 112h55" stroke="#c6a46a" stroke-width="2"/>
+<text x="395" y="117" text-anchor="middle" fill="#18342c" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">BUILDING A BETTER TOMORROW</text>
 </svg>
