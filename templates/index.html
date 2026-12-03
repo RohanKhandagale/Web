@@ -93,6 +93,17 @@
   </main>
 
   <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#home" aria-label="STHAVORA home"><img class="brand-logo" src="{{ url_for('static', filename='images/sthavora-logo.svg') }}" alt="STHAVORA — Building a better tomorrow"></a><p>Building spaces with purpose,<br>care and commitment.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> STHAVORA. All rights reserved.</span><span>Owner: Nitin Chandane · <a href="tel:+919146585218">+91 91465 85218</a></span><span>Designed with care.</span></div></footer>
+
+<div class="chat-launcher-wrap">
+<button class="chat-launcher" id="chat-launcher" type="button" aria-label="Chat with STHAVORA" aria-expanded="false">✦ Chat with us</button>
+<section class="chat-panel" id="chat-panel" aria-label="STHAVORA assistant" hidden>
+<div class="chat-header"><div><strong>STHAVORA Assistant</strong><small>Here to help with your project</small></div><button type="button" id="chat-close" aria-label="Close chat">×</button></div>
+<div class="chat-messages" id="chat-messages" aria-live="polite"><div class="chat-bubble bot">Hello! Welcome to STHAVORA. 👋 How can I help? Choose a topic or type your question.</div></div>
+<div class="chat-quick-actions"><button type="button" data-chat="services">Our services</button><button type="button" data-chat="estimate">Cost estimate</button><button type="button" data-chat="process">How it works</button><button type="button" data-chat="contact">Contact us</button></div>
+<form class="chat-input-row" id="chat-form"><input id="chat-input" type="text" maxlength="400" placeholder="Type your question..." aria-label="Type your question"><button type="submit" aria-label="Send message">➤</button></form>
+<a class="chat-whatsapp" href="https://wa.me/919146585218" target="_blank" rel="noopener noreferrer">Continue on WhatsApp ↗</a>
+</section></div>
+
   <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>
