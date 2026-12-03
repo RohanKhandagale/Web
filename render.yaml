@@ -1,7 +1,8 @@
 services:
   - type: web
-    name: shravani-construction
+    name: sthavora
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app
     envVars:
@@ -10,8 +11,4 @@ services:
       - key: SECRET_KEY
         generateValue: true
       - key: DATABASE_PATH
-        value: /var/data/enquiries.db
-    disk:
-      name: shravani-data
-      mountPath: /var/data
-      sizeGB: 1
+        value: /tmp/enquiries.db
