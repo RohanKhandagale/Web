@@ -43,3 +43,14 @@ if (year) year.textContent = new Date().getFullYear();
  document.querySelectorAll('[data-chat]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.getAttribute('data-chat');add(btn.textContent,'user');add(answers[key]||answers.greeting,'bot');}));
  form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim();if(!q)return;add(q,'user');add(reply(q),'bot');input.value='';input.focus();});
 })();
+
+/* Subtle eye tracking: the mascot looks toward the pointer, with no external library. */
+(() => {
+ const eyes=document.querySelectorAll('.mascot-eyes');
+ if(!eyes.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ document.addEventListener('pointermove',(event)=>{
+   const x=(event.clientX/window.innerWidth-.5)*2.2;
+   const y=(event.clientY/window.innerHeight-.5)*1.4;
+   eyes.forEach(group=>{group.style.transform='translate('+Math.max(-1.4,Math.min(1.4,x))+'px,'+Math.max(-.8,Math.min(.8,y))+'px)';});
+ },{passive:true});
+})();
