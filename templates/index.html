@@ -50,7 +50,7 @@
     <section class="intro section-pad" id="about">
       <div class="container intro-grid">
         <div class="intro-visual"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Warm contemporary residential interior"><div class="visual-caption"><span>01 / OUR APPROACH</span><strong>Spaces that feel<br>like they belong.</strong></div></div>
-        <div class="intro-copy"><p class="eyebrow">A FOUNDATION OF TRUST</p><h2>More than buildings.<br><em>Places to belong.</em></h2><p class="body-copy">Welcome to <strong>STHAVORA</strong>. We are focused on creating considered spaces that balance practical needs, thoughtful design and lasting value. Every project begins by listening — understanding your vision, your site and the way you want to live or work.</p><p class="body-copy">Led by owner <strong>Nitin Chandane</strong>, our approach is personal, transparent and detail-oriented, from planning conversations through execution.</p><a class="text-link dark-link" href="#contact">Start a conversation <span>↗</span></a><div class="owner-sign"><span class="sign-rule"></span><span><strong>Nitin Chandane</strong><small>FOUNDER · STHAVORA BUILDERS & DESIGN</small></span></div></div>
+        <div class="intro-copy"><p class="eyebrow">A FOUNDATION OF TRUST</p><h2>More than buildings.<br><em>Places to belong.</em></h2><p class="body-copy">Welcome to <strong>STHAVORA</strong>. We are focused on creating considered spaces that balance practical needs, thoughtful design and lasting value. Every project begins by listening — understanding your vision, your site and the way you want to live or work.</p><p class="body-copy">Led by owner <strong>Nitesh Chandane</strong>, our approach is personal, transparent and detail-oriented, from planning conversations through execution.</p><a class="text-link dark-link" href="#contact">Start a conversation <span>↗</span></a><div class="owner-sign"><span class="sign-rule"></span><span><strong>Nitesh Chandane</strong><small>FOUNDER · STHAVORA BUILDERS & DESIGN</small></span></div></div>
       </div>
     </section>
 
@@ -75,19 +75,61 @@
     <section class="statement"><div class="container statement-inner"><p class="eyebrow light">OUR PROMISE</p><h2>Thoughtful at every detail.<br><em>Committed at every step.</em></h2><span class="statement-mark">S+</span></div></section>
 
     <section class="projects section-pad" id="projects">
-      <div class="container"><div class="section-heading"><div><p class="eyebrow">COMPLETED PROJECTS · DEMO GALLERY</p><h2>Ideas made <em>tangible.</em></h2></div><p class="heading-aside">A glimpse of the kind of spaces and design directions we can help bring to life.</p></div>
-        <div class="project-grid">
-          <article class="project-card project-large"><div class="project-photo"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Contemporary house exterior concept"><span class="project-tag">DEMO CONCEPT</span></div><div class="project-meta"><div><h3>The Courtyard House</h3><p>Residential · Contemporary concept</p></div><span>01 / 03</span></div></article>
-          <article class="project-card"><div class="project-photo"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Minimal modern living room concept"><span class="project-tag">DEMO CONCEPT</span></div><div class="project-meta"><div><h3>Calm Living</h3><p>Interior · Minimal concept</p></div><span>02 / 03</span></div></article>
-          <article class="project-card"><div class="project-photo"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" alt="Modern villa architecture concept"><span class="project-tag">DEMO CONCEPT</span></div><div class="project-meta"><div><h3>Urban Villa</h3><p>Architecture · Modern concept</p></div><span>03 / 03</span></div></article>
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECTED WORK · PROJECT GALLERY</p><h2>Built with care.<br><em>Finished with detail.</em></h2></div>
+          <p class="heading-aside">A look at construction and interior work carried out by the STHAVORA team.</p>
         </div>
-        <p class="demo-disclaimer">Portfolio preview: these are illustrative demo concepts, not verified completed projects by STHAVORA. Replace with actual project photographs and details before publication.</p>
+        <div class="work-gallery">
+          <article class="work-card work-card-feature">
+            <a class="work-image" href="{{ url_for('static', filename='images/projects/project-1.webp') }}" target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='images/projects/project-1.webp') }}" alt="Building construction project showing exterior structural work" loading="lazy">
+              <span class="work-image-label">01 · BUILDING CONSTRUCTION</span>
+              <span class="work-expand" aria-hidden="true">↗</span>
+            </a>
+            <div class="work-caption"><h3>Building construction</h3><p>Exterior structure and on-site progress</p></div>
+          </article>
+          <article class="work-card">
+            <a class="work-image" href="{{ url_for('static', filename='images/projects/project-2.webp') }}" target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='images/projects/project-2.webp') }}" alt="Multi-storey building under construction" loading="lazy">
+              <span class="work-image-label">02 · STRUCTURAL WORK</span><span class="work-expand" aria-hidden="true">↗</span>
+            </a>
+            <div class="work-caption"><h3>Structural work</h3><p>On-site construction and detailing</p></div>
+          </article>
+          <article class="work-card">
+            <a class="work-image" href="{{ url_for('static', filename='images/projects/project-3.webp') }}" target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='images/projects/project-3.webp') }}" alt="Exterior view of a building construction project" loading="lazy">
+              <span class="work-image-label">03 · SITE PROGRESS</span><span class="work-expand" aria-hidden="true">↗</span>
+            </a>
+            <div class="work-caption"><h3>Construction progress</h3><p>Building exterior and site work</p></div>
+          </article>
+          <article class="work-card">
+            <a class="work-image work-image-portrait" href="{{ url_for('static', filename='images/projects/project-4.webp') }}" target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='images/projects/project-4.webp') }}" alt="Interior space during finishing work" loading="lazy">
+              <span class="work-image-label">04 · INTERIOR FINISHING</span><span class="work-expand" aria-hidden="true">↗</span>
+            </a>
+            <div class="work-caption"><h3>Interior finishing</h3><p>Interior work and surface preparation</p></div>
+          </article>
+          <article class="work-card">
+            <a class="work-image work-image-portrait" href="{{ url_for('static', filename='images/projects/project-5.webp') }}" target="_blank" rel="noopener">
+              <img src="{{ url_for('static', filename='images/projects/project-5.webp') }}" alt="Multi-storey building exterior project" loading="lazy">
+              <span class="work-image-label">05 · BUILDING EXTERIOR</span><span class="work-expand" aria-hidden="true">↗</span>
+            </a>
+            <div class="work-caption"><h3>Building exterior</h3><p>Multi-storey construction view</p></div>
+          </article>
+        </div>
+        <div class="work-video-heading"><div><p class="eyebrow">FROM THE SITE</p><h3>Watch the work <em>in motion.</em></h3></div><p>Short video highlights from construction and interior work.</p></div>
+        <div class="work-video-grid">
+          <article class="work-video-card"><video controls playsinline preload="metadata" poster="{{ url_for('static', filename='images/projects/project-1.webp') }}"><source src="{{ url_for('static', filename='images/projects/project-video-1.mp4') }}" type="video/mp4">Your browser does not support video playback.</video><div><span>VIDEO 01</span><h4>Construction on site</h4></div></article>
+          <article class="work-video-card"><video controls playsinline preload="metadata" poster="{{ url_for('static', filename='images/projects/project-4.webp') }}"><source src="{{ url_for('static', filename='images/projects/project-video-2.mp4') }}" type="video/mp4">Your browser does not support video playback.</video><div><span>VIDEO 02</span><h4>Interior finishing details</h4></div></article>
+          <article class="work-video-card"><video controls playsinline preload="metadata" poster="{{ url_for('static', filename='images/projects/project-4.webp') }}"><source src="{{ url_for('static', filename='images/projects/project-video-3.mp4') }}" type="video/mp4">Your browser does not support video playback.</video><div><span>VIDEO 03</span><h4>Interior design features</h4></div></article>
+        </div>
       </div>
     </section>
 
     <section class="process section-pad"><div class="container process-grid"><div><p class="eyebrow">HOW WE WORK</p><h2>A clear path<br>to <em>your space.</em></h2><p class="body-copy">Good outcomes grow from good communication. We keep the process understandable, collaborative and focused on your priorities.</p></div><div class="process-list"><div><span>01</span><section><h3>Listen & understand</h3><p>We discuss your goals, requirements, budget expectations and site context.</p></section></div><div><span>02</span><section><h3>Plan & design</h3><p>We shape the concept, layout and key project decisions with you.</p></section></div><div><span>03</span><section><h3>Build & coordinate</h3><p>We coordinate the work and keep communication moving through execution.</p></section></div><div><span>04</span><section><h3>Review & hand over</h3><p>We review the agreed work and walk through the completed scope together.</p></section></div></div></div></section>
 
-    <section class="contact section-pad" id="contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow light">LET'S BUILD SOMETHING MEANINGFUL</p><h2>Your idea deserves<br>a <em>strong foundation.</em></h2><p>Tell us a little about your project. We would be happy to hear what you have in mind.</p><div class="contact-details"><a href="tel:+919146585218"><span>CALL US</span>+91 91465 85218</a><a href="https://wa.me/919146585218" target="_blank" rel="noopener noreferrer"><span>WHATSAPP</span>Start a conversation ↗</a><div><span>OWNER</span>Nitin Chandane</div></div></div>
+    <section class="contact section-pad" id="contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow light">LET'S BUILD SOMETHING MEANINGFUL</p><h2>Your idea deserves<br>a <em>strong foundation.</em></h2><p>Tell us a little about your project. We would be happy to hear what you have in mind.</p><div class="contact-details"><a href="tel:+919146585218"><span>CALL US</span>+91 91465 85218</a><a href="https://wa.me/919146585218" target="_blank" rel="noopener noreferrer"><span>WHATSAPP</span>Start a conversation ↗</a><div><span>OWNER</span>Nitesh Chandane</div></div></div>
       <div class="contact-form-wrap"><h3>Tell us about your project</h3><p class="form-intro">Fields marked * are required.</p>
         {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}{% for category, message in messages %}<div class="flash {{ category }}" role="status">{{ message }}</div>{% endfor %}{% endif %}{% endwith %}
         <form action="{{ url_for('contact') }}" method="post">
@@ -102,7 +144,7 @@
     </div></section>
   </main>
 
-  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#home" aria-label="STHAVORA home"><img class="brand-logo" src="{{ url_for('static', filename='images/sthavora-logo-light.svg') }}" alt="STHAVORA — Building a better tomorrow"></a><p>Building spaces with purpose,<br>care and commitment.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> STHAVORA. All rights reserved.</span><span>Owner: Nitin Chandane · <a href="tel:+919146585218">+91 91465 85218</a></span><span>Designed with care.</span></div></footer>
+  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#home" aria-label="STHAVORA home"><img class="brand-logo" src="{{ url_for('static', filename='images/sthavora-logo-light.svg') }}" alt="STHAVORA — Building a better tomorrow"></a><p>Building spaces with purpose,<br>care and commitment.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> STHAVORA. All rights reserved.</span><span>Owner: Nitesh Chandane · <a href="tel:+919146585218">+91 91465 85218</a></span><span>Designed with care.</span></div></footer>
 
 <div class="chat-launcher-wrap">
 <button class="chat-launcher" id="chat-launcher" type="button" aria-label="Chat with STHAVORA" aria-expanded="false">
